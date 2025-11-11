@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روابط الوصول السريع</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            background-color: #ffffff;
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: 100%;
+            max-width: 450px;
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 35px;
+            font-size: 14px;
+        }
+        
+        .link-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background-color: #007bff;
+            color: white;
+            padding: 18px 25px;
+            margin: 15px 0;
+            border: none;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .link-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .link-button:active {
+            transform: translateY(-1px);
+        }
+        
+        .binance {
+            background: linear-gradient(135deg, #f0b90b 0%, #f8d12f 100%);
+            color: #1e2329;
+        }
+        
+        .binance:hover {
+            background: linear-gradient(135deg, #d8a60a 0%, #e0c020 100%);
+        }
+        
+        .trustwallet {
+            background: linear-gradient(135deg, #3375bb 0%, #4a8fd8 100%);
+        }
+        
+        .trustwallet:hover {
+            background: linear-gradient(135deg, #2a629d 0%, #3b7ec0 100%);
+        }
+        
+        .icon {
+            font-size: 24px;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            color: #999;
+            font-size: 12px;
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 40px 25px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .link-button {
+                font-size: 16px;
+                padding: 16px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 روابط الوصول السريع</h1>
+        <p class="subtitle">انقر على أي زر للوصول المباشر إلى حسابك</p>
+        
+        <a href="https://accounts.binance.com/ar/login" target="_blank" class="link-button binance">
+            <span class="icon">💰</span>
+            <span>تسجيل الدخول إلى Binance</span>
+        </a>
+        
+        <a href="https://trustwallet.com/ar/download" target="_blank" class="link-button trustwallet">
+            <span class="icon">🔐</span>
+            <span>تحميل Trust Wallet</span>
+        </a>
+        
+        <a href="https://chrome.google.com/webstore/detail/trust-wallet/egjidjbpglichdcondbcbdnbeeppgdph" target="_blank" class="link-button trustwallet">
+            <span class="icon">🌐</span>
+            <span>إضافة Trust Wallet للمتصفح</span>
+        </a>
+        
+        <div class="footer">
+            ⚠️ تأكد دائمًا من أنك على الموقع الرسمي قبل إدخال بياناتك
+        </div>
+    </div>
+</body>
+</html>
